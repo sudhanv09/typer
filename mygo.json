@@ -1,0 +1,6 @@
+{
+  "name": "typer",
+  "identifier": "com.example.typer",
+  "version": "0.1.0",
+  "out": "build"
+}
